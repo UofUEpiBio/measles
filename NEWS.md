@@ -3,6 +3,12 @@
 Tracks epiworldR 1.0.0 (its `v1-layers` branch), where contacts come from
 contact layers.
 
+* **Epiworld's Phase 6b** (epiworld#389; ported in epiworldR#240): the
+  hazard `-log(1 - p)` of the last probability seen is kept and new ones use
+  epiworld's own `log1m()`, so transmission is faster. The measles headers are
+  unchanged. Results have the same distribution as with 6a, but a run with
+  the same seed can diverge where a last-bit difference flips one draw.
+
 * **Epiworld's Phase 6a** (epiworld#388; ported in epiworldR 1.0.0):
   exposures are independent. A susceptible agent escapes infection with
   probability `prod(1 - p)` over its infectious contacts, and the infector is
