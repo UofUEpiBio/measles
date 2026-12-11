@@ -3,6 +3,12 @@
 Tracks epiworldR 1.0.0 (its `v1-layers` branch), where contacts come from
 contact layers.
 
+* **Epiworld's Phase 7a** (epiworld#393; ported in epiworldR#241): a
+  stage's contact weight can be any value in [0, 1], or read from a model
+  parameter, and contacts are thinned in proportion. The measles headers are
+  unchanged and the models only use weights 0 and 1, which take no random
+  draw, so results are identical to 6b.
+
 * **Epiworld's Phase 6b** (epiworld#389; ported in epiworldR#240): the
   hazard `-log(1 - p)` of the last probability seen is kept and new ones use
   epiworld's own `log1m()`, so transmission is faster. The measles headers are
